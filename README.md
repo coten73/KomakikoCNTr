@@ -1,8 +1,10 @@
 # KomakikoCNTr
 atrX的Komaki Won't Come to Class的汉化
+
 ~~闲着没屁事干随便搞的~~
 
 包括Android **自用** 版本，**注意不要传播**
+> 安卓版本从2026/12/4号更改应用包签名
 > **本仓库只存放发布信息与授权说明，不含汉化文件。**
 > 请到 [**Releases**](../../releases) 页面下载。
 
